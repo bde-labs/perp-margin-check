@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perp-margin-check"
+version = "0.1.0"
+description = "Check synthetic perpetual futures margin and funding calculations offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["futures", "margin", "funding", "validation", "offline"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Software Development :: Testing"]
+dependencies = []
+
+[project.scripts]
+perp-margin-check = "perp_margin_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/perp-margin-check"
+Repository = "https://github.com/bde-labs/perp-margin-check"
+Issues = "https://github.com/bde-labs/perp-margin-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["perp_margin_check*"]
