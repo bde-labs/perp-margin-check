@@ -1,0 +1,12 @@
+[
+{"case":"table-t","tolerance":"0.000001","tiers":[{"floor":"0","cap":"50000","mmr":"0.004","stated_amount":"0"},{"floor":"50000","cap":"250000","mmr":"0.005","stated_amount":"50"},{"floor":"250000","cap":"1000000","mmr":"0.01","stated_amount":"1350"},{"floor":"1000000","cap":"5000000","mmr":"0.025","stated_amount":"16300"}],
+"positions":[
+{"id":"wrong-basis","side":"long","size":"5","entry":"52000","mark":"48000","isolated_margin":"26000","tick":"0.01","leverage":"10","stated":{"mm":"1300"}},
+{"id":"entry-tier-lp","side":"long","size":"5","entry":"52000","mark":"48000","isolated_margin":"26000","tick":"0.01","leverage":"10","stated":{"liq_price":"47010.10"}},
+{"id":"bp-rounded-down","side":"long","size":"1","entry":"33333","mark":"33333","isolated_margin":"4762","tick":"0.5","leverage":"7","stated":{"bankruptcy_price":"28571.0"}},
+{"id":"thin-margin","side":"long","size":"1","entry":"50000","mark":"50000","isolated_margin":"100","tick":"0.01","leverage":"10"}],
+"funding":[
+{"id":"wrong-sign","side":"long","size":"3","mark":"60000","oracle":"59900","basis":"mark","rate":"0.0001","interval_hours":"8","stated":{"cash_flow":"18"}},
+{"id":"simple-is-compounded","side":"long","size":"1","mark":"60000","oracle":"60000","basis":"mark","rate":"0.0000125","interval_hours":"1","stated":{"apr_simple":"0.115719"}},
+{"id":"compounded-is-simple","side":"long","size":"1","mark":"60000","oracle":"60000","basis":"mark","rate":"0.0000125","interval_hours":"1","stated":{"apr_compounded":"0.1095"}}]}
+]
